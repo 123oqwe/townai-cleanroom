@@ -22,7 +22,7 @@
   "dependencies": {
     "@town/contracts": "file:../contracts",
     "@town/db": "file:../db",
-    "zod": "4.4.3"
+    "zod": "4.6.6"
   },
   "devDependencies": {
     "postgres": "3.4.9"
