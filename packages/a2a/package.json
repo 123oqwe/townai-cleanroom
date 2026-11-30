@@ -18,7 +18,7 @@
   },
   "dependencies": {
     "@town/contracts": "file:../contracts",
-    "zod": "4.4.3"
+    "zod": "4.6.6"
   },
   "devDependencies": {
     "@town/db": "file:../db",

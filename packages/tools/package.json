@@ -22,7 +22,7 @@
   "dependencies": {
     "@town/contracts": "file:../contracts",
     "@town/runtime": "file:../runtime",
-    "zod": "4.4.3"
+    "zod": "4.6.6"
   },
   "devDependencies": {
     "@town/agents": "file:../agents",
