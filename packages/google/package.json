@@ -19,7 +19,7 @@
   "dependencies": {
     "@town/contracts": "file:../contracts",
     "@town/identity": "file:../identity",
-    "zod": "4.4.3"
+    "zod": "4.6.6"
   },
   "devDependencies": {
     "@types/node": "24.13.3"
